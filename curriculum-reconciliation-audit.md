@@ -46,12 +46,12 @@ Generated from the scripts loaded by `index.html` with `node audit-curriculum.cj
 | 40 | עברית בשניים ב׳ | 4 | 102–125 | 9 | 9 | 3 | 19 | 0 | 4 | 0 | 0 |
 | 41 | עברית בשניים ב׳ | 5 | 126–151 | 12 | 12 | 3 | 22 | 0 | 4 | 0 | 0 |
 | 42 | עברית בשניים ב׳ | 6 | 152–180 | 10 | 10 | 3 | 14 | 0 | 4 | 0 | 0 |
-| 43 | עברית בשניים ב׳ | 7 | 181–211 | 8 | 8 | 3 | 19 | 0 | 4 | 0 | 0 |
+| 43 | עברית בשניים ב׳ | 7 | 181–211 | 8 | 8 | 3 | 19 | 0 | 14 | 0 | 0 |
 | 44 | עברית בשניים ב׳ | 8 | 212–239 | 13 | 13 | 3 | 19 | 0 | 4 | 0 | 0 |
 | 45 | עברית בשניים ב׳ | 9 | 240–274 | 17 | 17 | 3 | 21 | 0 | 4 | 0 | 0 |
 | 46 | עברית בשניים ב׳ | 10 | 275–308 | 21 | 21 | 3 | 25 | 0 | 4 | 0 | 0 |
 
-**Loaded totals:** 701 active chapter-bank questions; 138 Hebrew interpretation checks; 172 Reading Practice activities with 603 questions; 0 context-dependent bank items held out of chapter tests; 220 flashcards. 46/46 chapters are indexed ready.
+**Loaded totals:** 701 active chapter-bank questions; 138 Hebrew interpretation checks; 172 Reading Practice activities with 603 questions; 0 context-dependent bank items held out of chapter tests; 230 flashcards. 46/46 chapters are indexed ready.
 
 ## Reading Practice placement
 

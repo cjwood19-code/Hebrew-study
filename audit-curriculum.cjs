@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=__dirname,html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const scripts=[...html.matchAll(/<script src="([^"?]+)(?:\?[^" ]*)?"><\/script>/g)].map(m=>m[1]);
 const context={window:{},document:{getElementById:()=>null}};vm.createContext(context);
-for(const file of scripts.filter(f=>f.startsWith('textbook-')||f==='general-vocabulary-cards.js'||f==='general-flashcard-examples.js'||f.startsWith('ulpan4-cards-')||f.startsWith('lilmod-cards-')||f==='data.js'||f==='book-exercises.js'))
+for(const file of scripts.filter(f=>f.startsWith('textbook-')||f==='general-vocabulary-cards.js'||f==='general-flashcard-examples.js'||f.startsWith('ulpan4-cards-')||f.startsWith('lilmod-cards-')||f.startsWith('shnayim-cards-43-notes')||f==='data.js'||f==='book-exercises.js'))
   vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file});
 const {HEBREW_TEXTBOOK_CHAPTERS:chapters,HEBREW_TEXTBOOK_QUESTION_BANKS:banks,HEBREW_CHAPTER_INTERPRETATION:checks,HEBREW_CONTEXT_REVIEW_QUEUE:held,HEBREW_GENERAL_FLASHCARDS:cards,TRAINER_DATA:data}=context.window;
 assert.equal(chapters.length,46);

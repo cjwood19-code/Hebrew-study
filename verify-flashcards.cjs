@@ -5,8 +5,12 @@ function element(id){if(!elements.has(id))elements.set(id,{textContent:'',value:
 const storage=new Map([['hebrewGeneralFlashcardsV1',JSON.stringify({version:1,cards:{'lilmod-7-8-001':{status:'review',seen:2},'lilmod-7-8-002':{status:'known',seen:1}}})]]);
 const context={window:{},document:{getElementById:element},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)}};
 vm.createContext(context);
-for(const file of ['general-vocabulary-cards.js','general-flashcard-examples.js','shnayim-cards-38.js','shnayim-cards-39.js','ulpan4-cards-15-16.js','ulpan4-cards-17.js','lilmod-cards-18.js','lilmod-cards-19.js','lilmod-cards-20.js','lilmod-cards-21.js','lilmod-cards-22.js','lilmod-cards-23.js','lilmod-cards-26.js','lilmod-cards-27.js','lilmod-cards-28.js','lilmod-cards-29.js','lilmod-cards-30.js','lilmod-cards-31.js','lilmod-cards-32.js','lilmod-cards-33.js','lilmod-cards-34.js','lilmod-cards-35.js','lilmod-cards-36.js','general-flashcards.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,file),'utf8'),context,{filename:file});
-assert.equal(context.window.HEBREW_GENERAL_FLASHCARDS.length,220);
+for(const file of ['general-vocabulary-cards.js','general-flashcard-examples.js','shnayim-cards-43-notes.js','shnayim-cards-38.js','shnayim-cards-39.js','ulpan4-cards-15-16.js','ulpan4-cards-17.js','lilmod-cards-18.js','lilmod-cards-19.js','lilmod-cards-20.js','lilmod-cards-21.js','lilmod-cards-22.js','lilmod-cards-23.js','lilmod-cards-26.js','lilmod-cards-27.js','lilmod-cards-28.js','lilmod-cards-29.js','lilmod-cards-30.js','lilmod-cards-31.js','lilmod-cards-32.js','lilmod-cards-33.js','lilmod-cards-34.js','lilmod-cards-35.js','lilmod-cards-36.js','general-flashcards.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,file),'utf8'),context,{filename:file});
+assert.equal(context.window.HEBREW_GENERAL_FLASHCARDS.length,230);
+const art=context.window.HEBREW_GENERAL_FLASHCARDS.filter(c=>c.chapter===43);
+assert.equal(art.length,14);
+for(const card of art){assert.ok(card.exampleHe&&card.exampleEn&&card.sourcePage>=181&&card.sourcePage<=211)}
+for(const id of ['shnayim-7-005','shnayim-7-009']){const c=art.find(card=>card.id===id);assert.ok(c.transliteration&&c.studyNotes&&c.exampleKind)}
 element('flashcardSet').value='review';element('flashcardSet').onchange();
 element('flashcardStart').onclick();
 assert.equal(element('flashcardFront').textContent,'סוס');
@@ -45,4 +49,6 @@ element('flashcardExit').onclick();
 element('flashcardSet').value='41';element('flashcardDirection').value='he-en';element('flashcardSet').onchange();element('flashcardStart').onclick();
 let sawDiscipline=false;for(let i=0;i<4;i++){const word=element('flashcardFront').textContent;element('flashcardReveal').onclick();if(word==='משמעת'){sawDiscipline=true;assert.equal(element('flashcardTransliteration').textContent,"Pronunciation from student notes: MEESHMA'AT");assert.equal(element('flashcardTransliteration').hidden,false);}else assert.equal(element('flashcardTransliteration').hidden,true);element('flashcardKnown').onclick();element('flashcardNext').onclick();}assert.equal(sawDiscipline,true);
 assert.equal(JSON.parse(storage.get('hebrewGeneralFlashcardsV1')).cards['lilmod-7-8-002'].status,'known');
-console.log('PASS: all 220 context examples; reveal timing; both directions; review ratings and saved progress intact.');
+element('flashcardSet').value='43';element('flashcardSet').onchange();element('flashcardStart').onclick();
+assert.match(element('flashcardPosition').textContent,/14/);
+console.log('PASS: all 230 context examples; reveal timing; both directions; review ratings and saved progress intact.');
