@@ -26,13 +26,14 @@ Every chapter question displays its textbook, lesson or unit, and PDF page
 when known. Adapted multiple-choice questions are identified as practice,
 not as verbatim textbook exercises.
 
-The later note calling this a 39-chapter curriculum differs from the live
-46-chapter sequence by seven chapters. The app includes seven Fourth Part lessons,
-but no approved mapping confirms that these are the chapters meant to be excluded.
-The app retains stable
-chapter IDs and saved progress while that difference is reconciled. "Indexed
-ready" describes access to a chapter; it does not mean every question has
-been compared with its scanned textbook page.
+The user confirmed on December 12, 2026 that **all 46 chapters belong** in the
+curriculum, including the seven Fourth Part lessons (app chapters 11–17). The
+earlier 39-chapter note does not limit the approved curriculum or remove
+lessons. Keep the existing order, chapter IDs, and saved progress. Historical
+source audits may describe this as unresolved because they predate the decision;
+this paragraph supersedes that status. "Indexed ready" describes access to a
+chapter; it does not mean every question has been compared with its scanned
+textbook page.
 
 Reading Practice includes the original *אולפן עברית* lesson 10 passage about
 Nahalal (PDF page 105), its six printed comprehension questions with adapted

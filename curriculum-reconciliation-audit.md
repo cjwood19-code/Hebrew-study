@@ -232,7 +232,7 @@ Generated from the scripts loaded by `index.html` with `node audit-curriculum.cj
 
 ## Reconciliation findings
 
-- The current app index contains 46 chapters: 10 from אולפן עברית First Part, 7 from its Fourth Part, 19 from ללמוד עברית ברמה ב׳, and 10 from עברית בשניים לרמה ב׳. The later 39-chapter note equals 10 + 19 + 10 and appears to omit the seven Fourth Part chapters, but that intent has not been confirmed. Keep the 46 stable chapter IDs and saved progress until the intended mapping is resolved; 46 indexed ready does not mean 46 source-verified.
+- Curriculum decision, December 12, 2026: the user confirmed all 46 indexed chapters belong, including the seven אולפן עברית Fourth Part lessons (app chapters 11–17). The earlier 39-chapter note does not limit the approved curriculum. Preserve the established order, chapter IDs, and saved progress. Historical audit notes describing this as unresolved predate the decision. 46 indexed ready does not mean 46 source-verified.
 - Chapters 9–10 follow-up (אולפן עברית First Part): the Roni food dialogue and Ruti–Haim telephone dialogue now appear in Reading Practice alongside their four original choice questions. The six and five remaining Chapter Test items are standalone grammar and forms; see source-audit-9-10.md. This resolves the reported ״רותי רואה...״ context gap, but does not certify other chapters.
 
 - 0 passage-dependent chapter items remain held out of scoring. Chapter 46 now has source excerpts in Reading Practice; the activities do not automatically replace each former item.
