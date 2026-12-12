@@ -12,8 +12,17 @@ const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
 const start=app.indexOf('const readingPassages=['),end=app.indexOf('\nlet readingSession=null;',start);
 assert.ok(start>=0&&end>start);
 const passages=vm.runInNewContext(app.slice(start,end)+'\nreadingPassages',{D:{readingPassages:[]}});
-assert.equal(passages.length,172);
+assert.equal(passages.length,174);
 const byId=id=>{const passage=passages.find(p=>p.id===id);assert.ok(passage,id);return passage};
+for(const [id,phrase,question] of [
+  ['ulpan-9-roni','אני לא אוהב דגים!','רוני לא אוהב לאכול...'],
+  ['ulpan-10-ruti-phone','אני רואה תוכנית בטלוויזיה על חיות באפריקה.','רותי רואה...']
+]){
+  const p=byId(id);
+  assert.ok(p.he.includes(phrase)&&p.questions.some(q=>q.q===question));
+  assert.equal(p.questions.length,2);
+  assert.ok(p.questions.every(q=>q.kind.includes('Printed dialogue choice')&&q.opts.includes(q.a)&&q.explanation));
+}
 const voting=byId('shnayim-8-women-history').he;
 assert.ok(voting.includes('רק אחרי שנת 1918'));
 assert.ok(voting.indexOf('בשנת 1912')<voting.indexOf('שנת 1918'));

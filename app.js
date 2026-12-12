@@ -1542,6 +1542,28 @@ const readingPassages=[
   {"id":"shnayim-2-future-cloze","title":"יוצאים לדרך — עתיד","source":"עברית בשניים לרמה ב׳ • chapter 2 • PDF page 64 (printed page 53) • selected original future-tense fill-ins; choices adapted","he":"כתבו את הפועל בעתיד (שורות נבחרות מן התרגיל):\n1. מתי _____ (להחליט) לזרוק את כל הדברים שאת לא משתמשת בהם?\n2. אתם _____ (להמשיך) לגור בירושלים? מה _____ (להעדיף) ללמוד: גאולוגיה או אנתרופולוגיה?","en":"The textbook addresses one woman and then a group. Complete the selected future-tense blanks.","vocab":[["להחליט","to decide"],["להמשיך","to continue"]],"questions":[{"q":"מתי _____ (להחליט) לזרוק את כל הדברים שאת לא משתמשת בהם?","a":"תחליטי","opts":["תחליטי","תחליט","החלטתם","מחליט"],"kind":"Printed future fill-in · item 1 · adapted choices","explanation":"הפנייה היא אל את, נקבה יחידה; בעתיד להחליט נעשה תחליטי."},{"q":"אתם _____ (להמשיך) לגור בירושלים?","a":"תמשיכו","opts":["תמשיכו","ימשיכו","המשכתם","ממשיך"],"kind":"Printed future fill-in · item 2 · adapted choices","explanation":"הפנייה היא אל אתם, רבים נוכחים; בעתיד להמשיך נעשה תמשיכו."}]}
 ];
 
+/* Lesson 9–10 comprehension belongs beside the dialogue, not in an isolated chapter test. */
+readingPassages.push(
+  {id:"ulpan-9-roni",title:"רוני חוזר מהגן — שיחה עם אימא",
+   source:"אולפן עברית — חלק ראשון • lesson 9 • PDF page 94 (printed page 106) • original dialogue and printed choice questions; extra choices adapted",
+   he:"רוני: היי אימא!\nאימא: שלום רוני, מה נשמע?\nרוני: בסדר גמור!\nאימא: אתה רעב? אתה רוצה לאכול?\nרוני: בטח! אני רעב מאוד!\nאימא: יש דגים מצוינים...\nרוני: אני לא אוהב דגים!\nאימא: יש גם עוף ובשר, מה אתה מעדיף לאכול?\nרוני: אני מעדיף עוף...\nאימא: יש אורז ותפוחי אדמה... מה אתה מעדיף?\nרוני: אני אוהב אורז, אבל עכשיו אני מעדיף תפוחי אדמה עם קטשופ...\nאימא: ומה אתה רוצה לשתות? מיץ או סודה?\nרוני: אני מעדיף לשתות קוקה קולה... יש קולה אימא?\nאימא: אין...\nרוני: חבל... אז אני רוצה לשתות מיץ...",
+   en:"Roni comes home hungry and tells his mother what he does not like and what he prefers to eat and drink.",
+   vocab:[["מעדיף","prefers"],["דגים","fish"],["מיץ","juice"]],
+   questions:[
+    {q:"רוני לא אוהב לאכול...",a:"דגים",opts:["דגים","אורז","עוף","סודה"],kind:"Printed dialogue choice · PDF 94 · extra choice adapted",explanation:"רוני אומר לאימא: ״אני לא אוהב דגים!״"},
+    {q:"רוני מעדיף לשתות...",a:"קולה",opts:["קולה","מים","סודה","קפה"],kind:"Printed dialogue choice · PDF 94 · extra choice adapted",explanation:"הוא אומר: ״אני מעדיף לשתות קוקה קולה״; אחר כך אימא אומרת שאין קולה, ולכן הוא מבקש מיץ."}
+   ]},
+  {id:"ulpan-10-ruti-phone",title:"אולי בפעם אחרת — שיחת טלפון",
+   source:"אולפן עברית — חלק ראשון • lesson 10 • PDF page 110 (printed page 122) • original telephone dialogue and printed choice questions; extra choices adapted",
+   he:"הטלפון מצלצל. רותי עונה.\nחיים: היי רותי, מה שלומך? מה העניינים?\nרותי: שלומי מצוין, מה שלומך?\nחיים: נהדר. מה את עושה עכשיו?\nרותי: אני רואה תוכנית בטלוויזיה על חיות באפריקה.\nחיים: את רוצה לעשות משהו יחד?\nרותי: מה אתה מציע?\nחיים: לבלות! ״לעשות חיים״! אולי לראות סרט בקולנוע, אולי ללכת לרקוד...\nרותי: אני עייפה מאוד... לא עכשיו... אולי בפעם אחרת?\nחיים: בסוף השבוע? מה את אומרת?\nרותי: נהדר! אני כבר מחכה לסוף השבוע...\nחיים: לילה טוב!\nרותי: ליל מנוחה!",
+   en:"Haim phones Ruti. She is watching a television program; she is tired tonight and suggests another time. They agree on the weekend.",
+   vocab:[["רואה","is watching"],["מציע","suggests"],["מחכה","is waiting"]],
+   questions:[
+    {q:"רותי רואה...",a:"תוכנית בטלוויזיה על חיות באפריקה.",opts:["תוכנית בטלוויזיה על חיות באפריקה.","סרט קולנוע בטלוויזיה.","תוכנית ספורט בטלוויזיה.","תוכנית על מוזיקה."],kind:"Printed dialogue choice · PDF 110 · extra choice adapted",explanation:"רותי אומרת לחיים: ״אני רואה תוכנית בטלוויזיה על חיות באפריקה.״"},
+    {q:"רותי מחכה...",a:"לסוף השבוע",opts:["לסוף השבוע","למכתב חשוב מחו״ל","בתחנה לאוטובוס","לסוף החודש"],kind:"Printed dialogue choice · PDF 110 · extra choice adapted",explanation:"בסוף השיחה רותי אומרת: ״אני כבר מחכה לסוף השבוע״."}
+   ]}
+);
+
 /* Chapter 39: keep both original mosaic blanks beside their visible passage. */
 {
 const mosaic=readingPassages.find(p=>p.id==='shnayim-3-mosaic');

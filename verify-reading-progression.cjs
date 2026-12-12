@@ -20,7 +20,7 @@ vm.runInContext(fs.readFileSync(path.join(__dirname,'data.js'),'utf8'),context,{
 context.D=context.window.TRAINER_DATA;
 vm.runInContext(app.slice(from,to+'\nrenderReadingLibrary();'.length),context,{filename:'reading-excerpt.js'});
 const buttons=get('readingStoryButtons').children;
-assert.equal(buttons.length,172);
+assert.equal(buttons.length,174);
 const notice8=buttons.find(b=>b.textContent==='הודעה ופתק — שלומי לאבא');
 assert.ok(notice8);notice8.onclick();
 assert.match(get('readingSource').textContent,/lesson 8.*PDF page 86/);
@@ -145,4 +145,16 @@ const ticket=buttons.find(b=>b.textContent==='ענת, רפי והכרטיס — 
 const budapest=buttons.find(b=>b.textContent==='בודה ופשט — מילות יחס');assert.ok(budapest);budapest.onclick();assert.match(get('readingSource').textContent,/unit 7.*PDF page 98/);assert.match(get('readingPassage').textContent,/בין שתי הערים היה נהר גדול/);const budapestWrong=get('readingChoices').children.find(b=>b.textContent!=='מ');budapestWrong.onclick();assert.match(get('readingQuestionFeedback').textContent,/Correct answer: מ/);assert.equal(get('nextReadingQuestionBtn').classList.contains('hidden'),false);get('nextReadingQuestionBtn').onclick();assert.match(get('readingQuestionProgress').textContent,/Question 2 of 10$/);
 const pronouns=buttons.find(b=>b.textContent==='משה, מיכאל והכיסא — כינויי יחס');assert.ok(pronouns);pronouns.onclick();assert.match(get('readingSource').textContent,/unit 8.*PDF page 108/);assert.match(get('readingPassage').textContent,/חשבתי ______ כל היום/);const pronounWrong=get('readingChoices').children.find(b=>b.textContent!=='אליי');pronounWrong.onclick();assert.match(get('readingQuestionFeedback').textContent,/Correct answer: אליי/);assert.equal(get('nextReadingQuestionBtn').classList.contains('hidden'),false);get('nextReadingQuestionBtn').onclick();assert.match(get('readingQuestionProgress').textContent,/Question 2 of 5$/);
 const wandering=buttons.find(b=>b.textContent==='היהודי הנודד — לאומים');assert.ok(wandering);wandering.onclick();assert.match(get('readingSource').textContent,/unit 6.*PDF page 75/);assert.match(get('readingPassage').textContent,/סבא שלי נולד בצרפת/);
+const roni=buttons.find(b=>b.textContent==='רוני חוזר מהגן — שיחה עם אימא');assert.ok(roni);roni.onclick();
+assert.equal(get('readingPanel').classList.contains('hidden'),false);
+assert.match(get('readingPassage').textContent,/אני לא אוהב דגים!/);
+assert.equal(get('readingQuestion').textContent,'רוני לא אוהב לאכול...');
+const ruti=buttons.find(b=>b.textContent==='אולי בפעם אחרת — שיחת טלפון');assert.ok(ruti);ruti.onclick();
+assert.equal(get('readingPanel').classList.contains('hidden'),false);
+assert.match(get('readingPassage').textContent,/רותי: אני רואה תוכנית בטלוויזיה על חיות באפריקה/);
+assert.equal(get('readingQuestion').textContent,'רותי רואה...');
+get('readingChoices').children.find(b=>b.textContent!=='תוכנית בטלוויזיה על חיות באפריקה.').onclick();
+assert.match(get('readingQuestionFeedback').textContent,/Correct answer: תוכנית בטלוויזיה על חיות באפריקה/);
+assert.equal(get('nextReadingQuestionBtn').classList.contains('hidden'),false);
+get('nextReadingQuestionBtn').onclick();assert.equal(get('readingQuestion').textContent,'רותי מחכה...');
 console.log('PASS: Reading Practice source passage, wrong correction and Next, correct auto-advance, double-tap guard, saved result.');

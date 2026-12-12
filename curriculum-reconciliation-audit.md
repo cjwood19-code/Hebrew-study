@@ -12,8 +12,8 @@ Generated from the scripts loaded by `index.html` with `node audit-curriculum.cj
 | 6 | אולפן עברית 1 | 6 | 63–72 | 8 | 8 | 3 | 4 | 0 | 3 | 0 | 0 |
 | 7 | אולפן עברית 1 | 7 | 73–80 | 8 | 8 | 3 | 11 | 0 | 3 | 0 | 0 |
 | 8 | אולפן עברית 1 | 8 | 81–89 | 8 | 8 | 3 | 10 | 0 | 3 | 0 | 0 |
-| 9 | אולפן עברית 1 | 9 | 90–101 | 8 | 8 | 3 | 5 | 0 | 3 | 0 | 0 |
-| 10 | אולפן עברית 1 | 10 | 102–112 | 7 | 7 | 3 | 9 | 0 | 3 | 0 | 0 |
+| 9 | אולפן עברית 1 | 9 | 90–101 | 6 | 6 | 3 | 7 | 0 | 3 | 0 | 0 |
+| 10 | אולפן עברית 1 | 10 | 102–112 | 5 | 5 | 3 | 11 | 0 | 3 | 0 | 0 |
 | 11 | אולפן עברית 4 | 30 | 1–7 | 9 | 9 | 3 | 13 | 0 | 3 | 0 | 0 |
 | 12 | אולפן עברית 4 | 31 | 8–18 | 10 | 10 | 3 | 7 | 0 | 3 | 0 | 0 |
 | 13 | אולפן עברית 4 | 32 | 19–22 | 10 | 10 | 3 | 4 | 0 | 3 | 0 | 0 |
@@ -51,7 +51,7 @@ Generated from the scripts loaded by `index.html` with `node audit-curriculum.cj
 | 45 | עברית בשניים ב׳ | 9 | 240–274 | 17 | 17 | 3 | 21 | 0 | 4 | 0 | 0 |
 | 46 | עברית בשניים ב׳ | 10 | 275–308 | 21 | 21 | 3 | 25 | 0 | 4 | 0 | 0 |
 
-**Loaded totals:** 701 active chapter-bank questions; 138 Hebrew interpretation checks; 172 Reading Practice activities with 603 questions; 0 context-dependent bank items held out of chapter tests; 230 flashcards. 46/46 chapters are indexed ready.
+**Loaded totals:** 697 active chapter-bank questions; 138 Hebrew interpretation checks; 174 Reading Practice activities with 607 questions; 0 context-dependent bank items held out of chapter tests; 230 flashcards. 46/46 chapters are indexed ready.
 
 ## Reading Practice placement
 
@@ -227,14 +227,17 @@ Generated from the scripts loaded by `index.html` with `node audit-curriculum.cj
 - lilmod-18-comparisons: 3 questions; chapter 35; ללמוד עברית ברמה ב׳ • unit 18 • PDF page 210 (printed page 206) • selected original comparison fill-in lines; choices adapted.
 - lilmod-18-like: 3 questions; chapter 35; ללמוד עברית ברמה ב׳ • unit 18 • PDF page 214 (printed page 210) • selected original כמו-inflection fill-ins; choices adapted.
 - shnayim-2-future-cloze: 2 questions; chapter 38; עברית בשניים לרמה ב׳ • chapter 2 • PDF page 64 (printed page 53) • selected original future-tense fill-ins; choices adapted.
+- ulpan-9-roni: 2 questions; chapter 9; אולפן עברית — חלק ראשון • lesson 9 • PDF page 94 (printed page 106) • original dialogue and printed choice questions; extra choices adapted.
+- ulpan-10-ruti-phone: 2 questions; chapter 10; אולפן עברית — חלק ראשון • lesson 10 • PDF page 110 (printed page 122) • original telephone dialogue and printed choice questions; extra choices adapted.
 
 ## Reconciliation findings
 
 - The current app index contains 46 chapters: 10 from אולפן עברית First Part, 7 from its Fourth Part, 19 from ללמוד עברית ברמה ב׳, and 10 from עברית בשניים לרמה ב׳. The later 39-chapter note equals 10 + 19 + 10 and appears to omit the seven Fourth Part chapters, but that intent has not been confirmed. Keep the 46 stable chapter IDs and saved progress until the intended mapping is resolved; 46 indexed ready does not mean 46 source-verified.
+- Chapters 9–10 follow-up (אולפן עברית First Part): the Roni food dialogue and Ruti–Haim telephone dialogue now appear in Reading Practice alongside their four original choice questions. The six and five remaining Chapter Test items are standalone grammar and forms; see source-audit-9-10.md. This resolves the reported ״רותי רואה...״ context gap, but does not certify other chapters.
 
 - 0 passage-dependent chapter items remain held out of scoring. Chapter 46 now has source excerpts in Reading Practice; the activities do not automatically replace each former item.
 - 0 active bank questions lack a specific source-exercise label (though they have in-range PDF page metadata); 0 interpretation questions lack PDF page metadata. Those items need source-by-source editorial verification before claiming exact correspondence.
-- 701 active bank questions have item-specific explanations. The remaining 0 currently show the correct answer and a source reference; their rationale still needs authoring and review against the lesson.
+- 697 active bank questions have item-specific explanations. The remaining 0 currently show the correct answer and a source reference; their rationale still needs authoring and review against the lesson.
 - Every visible Reading Practice activity maps to a chapter in one of the three approved textbooks. Older intermediate-note material remains in the separate adaptive data without changing saved progress.
 - The earlier independent adaptive practice is a separate progression. It has 382 vocabulary entries (205 with source), 59 sentences (15 with source), and 63 book exercises. Its level numbers are not the textbook chapter numbers, so these pools cannot be counted as reconciled chapter questions. Saved adaptive progress is preserved.
 - Chapters 1–2 (אולפן עברית First Part): chapter 1 alphabet chart and vowel exercises were checked against PDF 1–14; its letter practice now carries page labels and three source-word interpretation checks. Chapter 2 has 15 corrected standalone exercise questions, three source-linked interpretation checks, and two visible source readings with seven adapted printed comprehension questions. Four flashcards quote lesson 2 sentences. See source-audit-1-2.md.

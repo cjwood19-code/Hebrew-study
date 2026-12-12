@@ -133,7 +133,7 @@ assert.equal(chapters[37].firstPage,38);assert.equal(chapters[37].lastPage,65);
 assert.equal(chapters[38].firstPage,66);assert.equal(chapters[38].lastPage,101);
 assert.equal(chapters[35].firstPage,215);assert.equal(chapters[35].lastPage,216);
 assert.equal(chapters[36].firstPage,13);assert.equal(chapters[36].lastPage,37);
-for(const level of [9,10]){assert.equal(banks[level].length,level===9?8:7);assert.ok(banks[level].every(q=>q.sourceExercise&&q.explanation&&q.practiceOrigin&&q.sourcePage>=chapters[level-1].firstPage&&q.sourcePage<=chapters[level-1].lastPage));}
+for(const level of [9,10]){assert.equal(banks[level].length,level===9?6:5);assert.ok(banks[level].every(q=>q.sourceExercise&&q.explanation&&q.practiceOrigin&&q.sourcePage>=chapters[level-1].firstPage&&q.sourcePage<=chapters[level-1].lastPage));}
 for(const level of [11,12]){assert.equal(banks[level].length,level===11?9:10);assert.ok(banks[level].every(q=>q.sourceExercise&&q.explanation&&q.practiceOrigin&&q.sourcePage>=chapters[level-1].firstPage&&q.sourcePage<=chapters[level-1].lastPage));assert.ok(banks[level].every((q,i,b)=>i===0||q.sourcePage>=b[i-1].sourcePage));}
 for(const level of [13,14]){assert.equal(banks[level].length,10);assert.ok(banks[level].every(q=>q.sourceExercise&&q.explanation&&q.practiceOrigin&&q.sourcePage>=chapters[level-1].firstPage&&q.sourcePage<=chapters[level-1].lastPage));assert.ok(banks[level].every((q,i,b)=>i===0||q.sourcePage>=b[i-1].sourcePage));}
 const checks=context.window.HEBREW_CHAPTER_INTERPRETATION;
